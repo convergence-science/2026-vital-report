@@ -12,6 +12,7 @@ project:
     - id: pdf
       format: typst
       template: https://github.com/convergence-science/convergence-pdf-template.git
+      # template: ../convergence-pdf-template
       article:
         - index.md
         - appendix.md

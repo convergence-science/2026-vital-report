@@ -210,3 +210,26 @@ Modularizing and automating research assembly and diversifying and decentralizin
 | Vulnerability of poorly supported infrastructure                                                                                                 | Advocate for improved models for sustaining open infrastructure (easier to make this case once researchers and institutions begin to embrace VIT^L)                                         |
 | Overreliance on AI before it performs consistently at high quality                                                                               | Ensure auditability and transparency regarding the origin of checks                                                                                                                         |
 | Backlash from researchers who disagree with their signal readouts                                                                                | Not specified                                                                                                                                                                               |
+
+## Acknowledgments
+
+The VIT^L Framework is a community-owned project. The first published version
+emerged from the collective work of the authors, with input and feedback from
+a wider group of experts to whom we are deeply grateful. Their perspectives,
+suggestions and critiques have strengthened the work, and demonstrated the
+value of ongoing engagement with the ideas presented as we pursue a better
+future for research communication.
+
+**Organizational support provided by:**
+
+National Academies of Sciences, Engineering, and Medicine \
+![](./images/nasem.png)
+
+Schmidt Sciences \
+![](./images/schmidt.png)
+
+SPARC \
+![](./images/sparc.png)
+
+Howard Hughes Medical Institute \
+![](./images/hhmi.png)
