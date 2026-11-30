@@ -4,5 +4,240 @@ project:
   title: 'The VIT^L Research Framework: How a new way of sharing research can make science easier to check and build on'
   abbreviations:
       'VIT^L': 'Versioned, Interoperable, Timely, Auditable, AI-Actionable, Attributable, and Linked'
+  authors:
+    - name: Rowan Cockett
+      orcid: 0000-0002-7859-8394
+      affiliations:
+        - curvenote
+        - csf
+    - name: Michele Avissar-Whiting
+      orcid: 0000-0003-0030-3135
+      affiliations:
+        - hhmi
+    - name: Katherine S. Corker
+      orcid: 0000-0002-7971-1678
+      affiliations:
+        - asapbio
+    - name: Matthew Akamatsu
+      orcid: 0000-0002-0286-5310
+      affiliations:
+        - discourse-graphs
+    - name: Claudio Aspesi
+      orcid: 0000-0002-2965-4855
+      affiliations:
+        - consultant
+    - name: Geoffrey Boulton
+      orcid: 0000-0001-9535-0684
+      affiliations:
+        - international-science-council
+    - name: Björn Brembs
+      orcid: 0000-0001-7824-7650
+      affiliations:
+        - university-of-regensburg
+    - name: Eileen Clancy
+      orcid: 0000-0001-9565-7985
+      affiliations:
+        - center-for-open-science
+    - name: Emily Ford
+      orcid: 0000-0003-0952-3660
+      affiliations:
+        - orfg
+    - name: Josh Gottesman
+      orcid: 0009-0004-8959-8754
+      affiliations:
+        - michael-j-fox-foundation
+    - name: Anna Hatch
+      orcid: 0000-0002-2111-3237
+      affiliations:
+        - hhmi
+    - name: Iain Hrynaszkiewicz
+      orcid: 0000-0002-9673-5559
+      affiliations:
+        - plos
+    - name: Heather Joseph
+      orcid: 0000-0002-3848-4704
+      affiliations:
+        - sparc
+    - name: Veronique Kiermer
+      orcid: 0000-0001-8771-7239
+      affiliations:
+        - plos
+    - name: Daniel A Lee
+      orcid: 0000-0001-7411-2740
+      affiliations:
+        - schmidt
+    - name: Michael Markie
+      orcid: 0000-0001-7021-3018
+      affiliations:
+        - icor
+    - name: Benjamin Miyamoto
+      orcid: 0000-0002-0286-2291
+      affiliations:
+        - pew
+    - name: Benjamin Olneck-Brown
+      affiliations:
+        - pew
+    - name: Stephanie Orphan
+      orcid: 0009-0001-1240-9992
+      affiliations:
+        - arxiv
+    - name: Louise Page
+      orcid: 0000-0002-7912-7041
+      affiliations:
+        - gates
+    - name: Damian Pattinson
+      orcid: 0000-0002-2606-6599
+      affiliations:
+        - elife
+    - name: Jessica Polka
+      orcid: 0000-0001-6610-9293
+      affiliations:
+        - mit
+    - name: Karthik Ram
+      orcid: 0000-0001-6996-0390
+      affiliations:
+        - uc-berkeley
+    - name: Carly Robinson
+      orcid: 0000-0002-8523-1478
+      affiliations:
+        - sparc
+    - name: Daniela Saderi
+      orcid: 0000-0002-6109-0367
+      affiliations:
+        - prereview
+    - name: Richard Sever
+      orcid: 0000-0001-6478-931X
+      affiliations:
+        - openrxiv
+    - name: Paul Shannon
+      orcid: 0000-0002-3684-4470
+      affiliations:
+        - elife
+    - name: Steinn Sigurðsson
+      orcid: 0000-0002-8187-1144
+      affiliations:
+        - arxiv
+    - name: Shelley Stall
+      orcid: 0000-0003-2926-8353
+      affiliations:
+        - agu
+    - name: Jonathan Starr
+      orcid: 0009-0007-1887-5410
+      affiliations:
+        - scios
+    - name: Gabriel Stein
+      orcid: 0000-0003-4003-0418
+      affiliations:
+        - openrxiv
+    - name: Nikola Stikov
+      orcid: 0000-0002-8480-5230
+      affiliations:
+        - neurolibre
+    - name: Tracy K. Teal
+      orcid: 0000-0002-9180-9598
+      affiliations:
+        - openrxiv
+    - name: Robert Thibault
+      orcid: 0000-0002-6561-3962
+      affiliations:
+        - asap
+    - name: Jakob Voigts
+      orcid: 0000-0002-5174-7214
+      affiliations:
+        - hhmi
+    - name: Kristen Ratan
+      orcid: 0000-0001-9697-0367
+      affiliations:
+        - rapid-science
+        - icor
+    - name: Zoe Wake Hyde
+      orcid: 0000-0002-9523-6635
+      affiliations:
+        - radish-press
+  affiliations:
+      - id: curvenote
+        name: Curvenote
+        url: https://curvenote.com
+        ror: 02mz0e468
+        city: Canmore
+        country: Canada
+      - id: csf
+        name: Continuous Science Foundation
+        url: https://continuousfoundation.org
+        ror: 00zwsrq61
+        city: Canmore
+        country: Canada
+      - id: hhmi
+        name: Howard Hughes Medical Institute
+        ror: 006w34k90
+      - id: asapbio
+        name: ASAPbio
+        ror: 05k4vg494
+      - id: discourse-graphs
+        name: Discourse Graphs
+      - id: consultant
+        name: Consultant
+      - id: international-science-council
+        name: International Science Council
+        ror: 034s44556
+      - id: university-of-regensburg
+        name: University of Regensburg
+        ror: 01eezs655
+      - id: center-for-open-science
+        name: Center for Open Science
+        ror: 05d5mza29
+      - id: orfg
+        name: ORFG
+      - id: michael-j-fox-foundation
+        name: Michael J. Fox Foundation
+        ror: 03arq3225
+      - id: plos
+        name: Public Library of Science
+        ror: 008zgvp64
+      - id: sparc
+        name: Scholarly Publishing and Academic Resources Coalition
+        ror: 01dktcn28
+      - id: schmidt
+        name: Schmidt
+      - id: icor
+        name: ICOR
+      - id: pew
+        name: Pew Charitable Trusts
+        ror: 02xhk2825
+      - id: arxiv
+        name: arXiv
+        ror: 00m2zh467
+      - id: gates
+        name: Gates Foundation
+        ror: 0456r8d26
+      - id: elife
+        name: eLife
+        ror: 04rjz5883
+      - id: mit
+        name: Massachusetts Institute of Technology
+        ror: 042nb2s44
+      - id: uc-berkeley
+        name: UC Berkeley
+        ror: 01an7q238
+      - id: prereview
+        name: PREreview
+        ror: 00d496d44
+      - id: openrxiv
+        name: openRxiv
+        ror: 03vc1wb14
+      - id: agu
+        name: American Geophysical Union
+        ror: 00var5q80
+      - id: scios
+        name: SciOS
+      - id: neurolibre
+        name: Neurolibre
+      - id: asap
+        name: Aligning Science Across Parkinson's
+        ror: 03zj4c476
+      - id: rapid-science
+        name: Rapid Science
+      - id: radish-press
+        name: Radish Press
 site:
   template: curvenote@latest
