@@ -2,8 +2,20 @@ version: 1
 project:
   id: 01a20d49-a4a5-7cb4-9c9f-1749da93eb07
   title: 'The VIT^L Research Framework: How a new way of sharing research can make science easier to check and build on'
+  short_title: 'The VIT^L Research Framework'
   abbreviations:
       'VIT^L': 'Versioned, Interoperable, Timely, Auditable, AI-Actionable, Attributable, and Linked'
+  description: The VIT^L Framework describes a methodology for research assembly and sharing, created by an Action Collaborative emerging from the US National Academies’ Roundtable on Aligning Incentives for Open Science. The document is open for comment, and we are actively seeking feedback to incorporate into future versions.
+  license: CC-BY-4.0
+  open_access: true
+  exports:
+    - id: pdf
+      format: typst
+      template: https://github.com/convergence-science/convergence-pdf-template.git
+      article:
+        - index.md
+        - appendix.md
+      output: full_text.pdf
   authors:
     - name: Michele Avissar-Whiting
       orcid: 0000-0003-0030-3135
