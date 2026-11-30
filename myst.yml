@@ -5,11 +5,6 @@ project:
   abbreviations:
       'VIT^L': 'Versioned, Interoperable, Timely, Auditable, AI-Actionable, Attributable, and Linked'
   authors:
-    - name: Rowan Cockett
-      orcid: 0000-0002-7859-8394
-      affiliations:
-        - curvenote
-        - csf
     - name: Michele Avissar-Whiting
       orcid: 0000-0003-0030-3135
       affiliations:
@@ -38,6 +33,11 @@ project:
       orcid: 0000-0001-9565-7985
       affiliations:
         - center-for-open-science
+    - name: Rowan Cockett
+      orcid: 0000-0002-7859-8394
+      affiliations:
+        - curvenote
+        - csf
     - name: Emily Ford
       orcid: 0000-0003-0952-3660
       affiliations:
