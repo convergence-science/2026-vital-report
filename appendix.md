@@ -243,7 +243,7 @@ The frameworks, policies, and publications below are closely related to the VIT^
 
 [Reproducibility and Replicability in Science](https://doi.org/10.17226/25303) (NASEM, 2019). The Academies' definitions of reproducibility and replicability, useful for the report's signals vocabulary.
 
-[Invest in Open Infrastructure's 2026 State of Open Infrastructure report](https://investinopen.org/blog/the-2026-state-of-open-infrastructure-report-running-to-stay-in-place/) analyzed more than $663 million (USD) in open infrastructure grant from 2021 to 2026 and found that only 29% ($192 million) funded open infrastructures directly, with $105 million going to research and development and $64 million to operations. It recommends funding infrastructure directly, treating maintenance as a budget line, and building persistent identifiers into policy.
+[Invest in Open Infrastructure's 2026 State of Open Infrastructure report](https://investinopen.org/blog/the-2026-state-of-open-infrastructure-report-running-to-stay-in-place/) analyzed more than \$663 million (USD) in open infrastructure grant from 2021 to 2026 and found that only 29% ($192 million) funded open infrastructures directly, with $105 million going to research and development and \$64 million to operations. It recommends funding infrastructure directly, treating maintenance as a budget line, and building persistent identifiers into policy.
 
 #### Publishing models and proposals
 
