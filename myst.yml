@@ -17,6 +17,9 @@ project:
         - index.md
         - appendix.md
       output: full_text.pdf
+  downloads:
+      - id: pdf
+        title: VIT^L Framework
   authors:
     - name: Michele Avissar-Whiting
       orcid: 0000-0003-0030-3135
