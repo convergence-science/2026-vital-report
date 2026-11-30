@@ -1,0 +1,8 @@
+version: 1
+project:
+  id: 01a20d49-a4a5-7cb4-9c9f-1749da93eb07
+  title: 'The VIT^L Research Framework: How a new way of sharing research can make science easier to check and build on'
+  abbreviations:
+      'VIT^L': 'Versioned, Interoperable, Timely, Auditable, AI-Actionable, Attributable, and Linked'
+site:
+  template: curvenote@latest
