@@ -11,6 +11,7 @@ project:
   toc:
     - file: index.md
     - file: appendix.md
+  github: https://github.com/convergence-science/2026-vital-report
   exports:
     - id: pdf
       format: typst
