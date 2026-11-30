@@ -33,21 +33,23 @@ A number of themes emerged early and held throughout the meetings. There was gen
 3. Machine-readable
 4. Auditable and actionable
 
-There was also agreement that the version of record should be de-centered in favor of a record that normalizes multiple versions and corrections. The survey revealed broad agreement that AI can and should help validate technical and procedural aspects of research while curation and judgements of significance and impact should stay (for the time being) in the domain of humans. Many participants encouraged looking to other systems of credit and evaluation for lessons, broadly agreeing that single metrics should be avoided. Meanwhile, some members of the group questioned whether continuous publication is a practical or wise model.
+There was also agreement that the version of record should be de-centered in favor of a record that normalizes multiple versions and corrections. The survey revealed broad agreement that AI can and should help validate technical and procedural aspects of research while judgements about ethics, social value and impact should involve the people the research affects and stay in the domain of humans. Many participants encouraged looking to other systems of credit and evaluation for lessons, broadly agreeing that single metrics should be avoided. Meanwhile, some members of the group questioned whether continuous publication is a practical or wise model.
 
 Across the focus areas, the group recognized that metadata is foundational and that the goal should be a _protocol_ for existing infrastructure to adopt rather than a _platform_ to be built de novo. Participants also acknowledged that governance for a distributed protocol would be challenging - yet operational stability depends on identifying bodies who can steward standards and signals and safeguard against gaming, co-opting, and politicization. Because researchers provide the raw materials for this system, they must also form the foundation of these efforts. Finally, the observation that the open science movement has a messaging problem found resonance: "open" does not sufficiently capture what is needed in the era of AI, an ever worsening peer review crisis, and widespread integrity concerns.
 
 ### Moving toward Convergence
 
-The Roundtable's current phase is concluding and as other Roundtable work has evolved into an effort to influence and messaging institutional and funding leaders, This Action Collaborative's work has evolved into a broader community initiative and a new conference, [Convergence](https://www.convergescience.org), to be held in Montreal in June 2027 adjacent to the Metascience conference. This report is our final deliverable. It presents the VIT^L framework developed by the group, a deep dive into the consolidated focus areas, case studies of the initiatives already putting the principles into practice, and a call to action. The report will open for public comment and set the stage for the Convergence conference.
+The Roundtable's current phase is concluding and as other Roundtable work has evolved into an effort to influence and messaging institutional and funding leaders, This Action Collaborative's work has evolved into a broader community initiative and a new conference, [Convergence](https://www.convergescience.org/), to be held in Montreal in June 2027 adjacent to the Metascience conference. This report is our final deliverable. It presents the VIT^L framework developed by the group, a deep dive into the consolidated focus areas, case studies of the initiatives already putting the principles into practice, and a call to action. The report will open for public comment and set the stage for the Convergence conference.
 
 # Existing Components for a VIT^L Research Ecosystem
+
+_The initiatives listed below are drawn from the work and networks of the members of the NASEM Action Collaborative II. The list is demonstrative rather than exhaustive and we welcome the addition of relevant efforts from the community._
 
 ## Research Assembly and Record of Versions
 
 #### Curvenote
 
-[Curvenote](https://curvenote.com/), a company founded in 2019, builds publishing infrastructure for structured and computational research content and is a core contributor to MyST Markdown, the document system used in the Jupyter ecosystem. Its platform powers journals and proceedings including Physiome and the SciPy Proceedings, as well as the [HHMI Workspace](#hhmi-workspace) and the [openRxiv Labs Reader](https://connect.medrxiv.org/news/2026/06/11/curvenote_reader_launch). Curvenote co-founder Rowan Cockett also co-founded the [Continuous Science Foundation](https://continuousfoundation.org), which stewards [OXA](#oxa).
+[Curvenote](https://curvenote.com/), a company founded in 2019, builds publishing infrastructure for structured and computational research content and is a core contributor to MyST Markdown, the document system used in the Jupyter ecosystem. Its platform powers journals and proceedings including Physiome and the SciPy Proceedings, as well as the HHMI Workspace and the [openRxiv Labs Reader](https://connect.medrxiv.org/news/2026/06/11/curvenote_reader_launch). Curvenote co-founder Rowan Cockett also co-founded the Continuous Science Foundation, which stewards OXA.
 
 #### Discourse graphs
 
@@ -59,7 +61,6 @@ The Roundtable's current phase is concluding and as other Roundtable work has ev
 
 Each preprint is broken into claims and questions, with supporting evidence and figures set out in a linear narrative that shows what the paper finds and how machines interpret it. Open standards (OXA, MIRA and Docmaps) make these modules machine-readable. This would let AI scientists interpret research consistently, add their own findings to the graph, and let other systems reuse them and researchers check them. It would also enable claim-by-claim peer review against linked evidence, code, and data where automated checks and expert judgement would work together to focus human attention where it matters most.
 
-(hhmi-workspace)=
 #### HHMI Workspace
 
 [HHMI Workspace](https://workspace.hhmi.org/) is an internal platform, powered by Curvenote, that HHMI created to help its scientists prepare for publication and comply with its publishing policies, in particular the [Immediate Access to Research](https://hhmicdn.blob.core.windows.net/policies/Immediate-Access-to-Research.pdf) policy. The policy applies to articles submitted on or after January 1, 2026, requires initial and revised preprints under a CC BY 4.0 license, and states that for internal HHMI evaluations, a preprint version of the scientist's choosing, rather than any subsequent journal publication, will generally serve as the official version of the article. The modules within HHMI's Workspace are being made [open source](https://github.com/HHMI-HQ/hhmi-workspace) so that others can replicate the model.
@@ -80,7 +81,6 @@ Lifecycle Journal was a research and development pilot from the [Center for Open
 
 [NeuroLibre](https://neurolibre.org/), developed under the Canadian Open Neuroscience Platform, publishes reproducible preprints that combine narrative, data, code, and runtime environments in an interactive, online-executable form; its collection is small and focused on neuroimaging and MRI engineering. Its successor, [Evidence Dynamic Papers](https://evidencepub.io/), extends the model to all sciences with "interactive, online-executable publications that can import each other and evolve with new data," and is currently in beta and not yet open for submissions. [Karakuzu (Aperture Neuro, 2025)](https://apertureneuro.org/article/146072-toward-a-woven-literature-open-source-infrastructure-for-networked-scientific-publishing) describes the underlying idea as a "woven literature," in which narrative, data, code, and computational environments are stitched together from the outset.
 
-(oxa)=
 #### Open Exchange Architecture (OXA)
 
 The [Open Exchange Architecture (OXA)](https://www.oxa.dev/) is an open community specification for representing scientific documents and their components (text, math, figures, code, metadata, and executable or interactive elements) as structured JSON objects, so that different authoring, publishing, and reading tools can exchange the same content. It is stewarded by the [Continuous Science Foundation](https://continuousfoundation.org/about) (CSF) and took shape at a [November 2025 standards meeting](https://articles.continuousfoundation.org/articles/scientific-standards-meeting) in San Diego hosted by openRxiv and CSF, with participants from eLife, PLOS, Curvenote, Project Jupyter, and Stencila. Supporters listed in the [specification repository](https://github.com/oxa-dev/oxa) include openRxiv, Stencila, CSF, Curvenote, Project Jupyter (MyST), Posit (Quarto), eLife Pathways and Creative Commons. The published schema is at an early version (0.0.1), and changes are proposed through an open request-for-comments process.
@@ -119,7 +119,7 @@ In 2023, eLife changed its approach to peer review to make the judgments of edit
 
 #### Modular peer review
 
-A [2026 working group](https://continuousfoundation.org/peer-review) convened by the [Continuous Science Foundation](https://continuousfoundation.org) and PREreview sought to explore how peer review might take place in the context of modular research outputs beyond articles. They investigated how such work might be attributed and how review in contexts like data and analysis code might differ from review of articles.
+A [2026 working group](https://continuousfoundation.org/peer-review) convened by the Continuous Science Foundation and PREreview sought to explore how peer review might take place in the context of modular research outputs beyond articles. They investigated how such work might be attributed and how review in contexts like data and analysis code might differ from review of articles.
 
 #### NISO working group on trust markers
 
@@ -205,13 +205,13 @@ Typed citations record whether a citing work supports, disputes, or merely menti
 
 The [Open Research Funders Group](https://www.orfg.org) (ORFG) connects private philanthropic and funding organizations worldwide invested in open scholarship, open research, open outputs, and open solutions. As a community it develops and shares resources to support funders in implementing policies and practices in open science, many of which would support VIT^L as a framework.
 
-#### Research Data Alliance (RDA)
-
-[The Research Data Alliance](https://www.rd-alliance.org/), launched in 2013, is a global community whose working and interest groups develop recommendations for sharing and reusing research data. The FAIR Principles for Research Software came from a working group it convened with ReSA and FORCE11. Its open, consensus-based process offers a model for the coordination that shared specifications for VIT^L would need.
-
 #### PRC Alliance
 
 The [PRC Alliance](https://publish-review-curate.org/2026/09/07/launch-event-publish-review-curate-prc-shaping-the-future-of-scholarly-publishing-registration-now-open/), a joint initiative of COAR and ASAPbio with funding from Arcadia through the COAR Notify Project, aims to strengthen coordination across the growing number of publish-review-curate initiatives, make them more visible, and give them a shared voice when advocating for the model. It launched with an online event on October 28, 2026.
+
+#### Research Data Alliance (RDA)
+
+[The Research Data Alliance](https://www.rd-alliance.org/), launched in 2013, is a global community whose working and interest groups develop recommendations for sharing and reusing research data. The FAIR Principles for Research Software came from a working group it convened with ReSA and FORCE11. Its open, consensus-based process offers a model for the coordination that shared specifications for VIT^L would need.
 
 ## Related Frameworks, Policies, and Literature
 
