@@ -16,7 +16,7 @@ project:
       article:
         - index.md
         - appendix.md
-      output: full_text.pdf
+      output: vital_framework.pdf
   downloads:
       - id: pdf
         title: VIT^L Framework
