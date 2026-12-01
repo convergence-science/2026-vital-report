@@ -224,16 +224,8 @@ suggestions and critiques have strengthened the work, and demonstrated the
 value of ongoing engagement with the ideas presented as we pursue a better
 future for research communication.
 
-**Organizational support provided by:**
-
-National Academies of Sciences, Engineering, and Medicine \
-![](./images/nasem.png)
-
-Schmidt Sciences \
-![](./images/schmidt.png)
-
-SPARC \
-![](./images/sparc.png)
-
-Howard Hughes Medical Institute \
-![](./images/hhmi.png)
+**Organizational support provided by:** \
+![National Academies of Sciences, Engineering, and Medicine](./images/nasem.png) \
+![Schmidt Sciences](./images/schmidt.png) \
+![SPARC](./images/sparc.png) \
+![Howard Hughes Medical Institute](./images/hhmi.png)
