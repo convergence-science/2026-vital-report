@@ -237,7 +237,7 @@ Geeta Swamy, HELIOS \
 Karen Estlund, Colorado State University \
 Karla Hagan, NASEM \
 Kate McCready, BTAA \
-Ludo Waltman, Centre for Science and Technology Studies (CWTS), Leiden University/Research on Research  \Institute (RoRI)
+Ludo Waltman, Centre for Science and Technology Studies (CWTS), Leiden University/Research on Research Institute (RoRI) \
 Michelle Durborow, MJFF \
 Nick Shockey, SPARC \
 Paolo Mengiafico, Duke University \
