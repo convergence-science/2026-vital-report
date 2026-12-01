@@ -224,6 +224,31 @@ suggestions and critiques have strengthened the work, and demonstrated the
 value of ongoing engagement with the ideas presented as we pursue a better
 future for research communication.
 
+**Our thanks to:**
+Allison Langham-Putrow, University of Minnesota \
+Ashley Farley, Gates Foundation \
+Athena Jackson, UCLA \
+Bodo Stern, HHMI \
+Bryn Geffert, University of Vermont \
+Catherine Mitchell, CDL \
+Chris Bourg, MIT Libraries \
+Chris Marcum, Consultant \
+Devin Savage, Illinois Institute of Technology \
+Geeta Swamy, HELIOS \
+Karen Estlund, Colorado State University \
+Karla Hagan, NASEM \
+Kate McCready, BTAA \
+Ludo Waltman, Centre for Science and Technology Studies (CWTS), Leiden University/Research on Research  \Institute (RoRI)
+Michelle Durborow, MJFF \
+Nick Shockey, SPARC \
+Paolo Mengiafico, Duke University \
+Raym Crow, SPARC/S20 \
+Ross Mounce, Arcadia \
+Sharla Lair, Lyrasis \
+Sonya Dumanis, ASAP \
+Zach Chandler, Stanford University \
+Zoe Ancion, ANR
+
 **Organizational support provided by:** \
 ![National Academies of Sciences, Engineering, and Medicine](./images/nasem.png) \
 ![Schmidt Sciences](./images/schmidt.png) \
