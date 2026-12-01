@@ -4,6 +4,10 @@ title: |
   science easier to check and build on
 ---
 
+:::{tip} Open for comment
+This document is open for comment, and we are actively seeking feedback to incorporate into future versions. Please share any comments, questions or other feedback on the [open GDoc version of the framework](https://docs.google.com/document/d/1IlxSo56cTFjprXRBt3WvyB4BPDFsRw958KmqbFISmIc/edit?tab=t.z8kqz5y8r66a#heading=h.p6ayezruz3qm).
+:::
+
 (summary)=
 # Summary
 
