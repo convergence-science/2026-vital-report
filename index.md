@@ -28,14 +28,13 @@ Researchers increasingly work in digital environments and routinely produce data
 
 This report presents the VIT^L (pronounced "vital") framework as a way to knit together the work of these builders and name the properties that maximize the potential for reproducibility and integrity in a world of AI-assisted research. VIT^L describes the properties research outputs should have: **Versioned, Interoperable, Timely, Auditable, AI-Actionable, Attributable,** and **Linked**. In short, it describes what research output would look like if it were designed around researchers' needs and for the benefit of science. After a year of monthly discussions bisected by an intensive two-day workshop, the members of this Action Collaborative aligned around the VIT^L framework.
 
-(what-vital-research-looks-like-in-action)=
-## What VIT^L research looks like in action
-
+:::{tip #what-vital-research-looks-like-in-action} What VIT^L research looks like in action
 _The following scenario is assembled from the group's discussions to illustrate a potential future._
 
 A researcher finishes months of analysis. Instead of waiting several more months to write up a full manuscript, her data, analysis code, protocols, and results are automatically recorded, stably archived and shared as she records them, each output with its own identifier and metadata explaining what was done. Automated checks run as outputs are deposited. The data are accessible and well structured, the statistics are appropriate for the analysis, the reagents are properly identified, and the metadata are accurate and complete. Errors appear in several places in the code, so the researcher corrects them, rechecks her analysis, and creates a new version. The results of those checks are themselves recorded as metadata that anyone — human or machine — can see and interrogate. Colleagues in her field download and ask a question about one of her datasets and a community review group comments on a specific figure. After several weeks, her corrections, amendments and improvements are instantiated as another version, and the history of what changed is visible as a change log. Months later, another lab imports one of her results directly into its own analysis, and the system automatically attributes her contribution. An automated synthesis tool ingests the study's claims and assembles related claims across hundreds of studies, showing which claims are well supported, which are contested, and where the gaps lie. A funder uses this claim map to identify where the evidence is thin or needs further investigation. When her results are independently reproduced, the status of the respective package moves from "validated" to "reproduced."
 
 Each component of this future vision already exists in some form or another. What does not yet exist is a framework to connect these pieces. This connectivity is critical to the knowledge discovery and dissemination cycle. Experiments produce results, results feed synthesis, synthesis reveals gaps, gaps prompt new proposals, and new proposals yield new experiments and new results. The tighter the loop, the faster researchers can build upon each other's work and make progress.
+:::
 
 (vital-research-about-the-framework)=
 # VIT^L Research: About the Framework
