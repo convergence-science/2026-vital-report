@@ -224,7 +224,7 @@ suggestions and critiques have strengthened the work, and demonstrated the
 value of ongoing engagement with the ideas presented as we pursue a better
 future for research communication.
 
-**Our thanks to:**
+**Our thanks to:** \
 Allison Langham-Putrow, University of Minnesota \
 Ashley Farley, Gates Foundation \
 Athena Jackson, UCLA \
