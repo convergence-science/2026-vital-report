@@ -8,6 +8,7 @@ project:
   description: The VIT^L Framework describes a methodology for research assembly and sharing, created by an Action Collaborative emerging from the US National Academies’ Roundtable on Aligning Incentives for Open Science. The document is open for comment, and we are actively seeking feedback to incorporate into future versions.
   license: CC-BY-4.0
   open_access: true
+  thumbnail: thumbnail.png
   toc:
     - file: index.md
     - file: appendix.md
