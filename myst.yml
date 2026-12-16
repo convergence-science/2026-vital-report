@@ -167,15 +167,15 @@ project:
       orcid: 0000-0002-5174-7214
       affiliations:
         - hhmi
+    - name: Zoe Wake Hyde
+      orcid: 0000-0002-9523-6635
+      affiliations:
+        - radish-press
     - name: Kristen Ratan
       orcid: 0000-0001-9697-0367
       affiliations:
         - rapid-science
         - icor
-    - name: Zoe Wake Hyde
-      orcid: 0000-0002-9523-6635
-      affiliations:
-        - radish-press
   affiliations:
       - id: curvenote
         name: Curvenote
